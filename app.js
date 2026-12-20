@@ -769,7 +769,45 @@
     `;
   }
 
+  function renderMapCard(m) {
+    return `
+      <article class="card">
+        <h3>${esc(m.title)}</h3>
+        <div class="role">${esc(m.subtitle)}</div>
+        <a href="${esc(m.src)}" target="_blank" rel="noopener">
+          <img class="map-thumb" src="${esc(m.src)}" alt="${esc(m.title)}" loading="lazy" />
+        </a>
+      </article>
+    `;
+  }
+
   function renderLocations() {
+    const officialMaps = [
+      { title: "Faerûn (Reinos Olvidados)", subtitle: "Mapa general del continente", src: "assets/official/maps/map-faerun-general.webp" },
+      { title: "Región de Phandalin", subtitle: "Costa de la Espada y Sendero de Triboar", src: "assets/official/map-region.webp" },
+      { title: "Phandalin", subtitle: "Mapa oficial del pueblo", src: "assets/official/map-phandalin.webp" },
+      { title: "Puerta de Baldur (Baldur's Gate)", subtitle: "Mapa urbano para jugadores", src: "assets/official/maps/map-baldurs-gate.jpg" },
+      { title: "Isla de la Tempestad", subtitle: "Costa de la Espada · Mapa general", src: "assets/official/maps/map-stormwreck-isle.jpg" },
+      { title: "Candlekeep", subtitle: "Fortaleza-biblioteca · Mapa limpio", src: "assets/official/maps/map-candlekeep.webp" },
+      { title: "Los Valles (The Dalelands)", subtitle: "Mapa regional limpio", src: "assets/official/maps/map-dalelands.webp" },
+      { title: "Valle del Viento Helado (Icewind Dale)", subtitle: "Mapa regional limpio", src: "assets/official/maps/map-icewind-dale.webp" },
+      { title: "Bryn Shander", subtitle: "Diez Ciudades · Mapa limpio", src: "assets/official/maps/map-bryn-shander.webp" },
+      { title: "Calimshan", subtitle: "Mapa regional limpio", src: "assets/official/maps/map-calimshan.webp" },
+      { title: "Calimport", subtitle: "Mapa urbano limpio", src: "assets/official/maps/map-calimport.webp" },
+      { title: "Islas Moonshae", subtitle: "Mapa regional limpio", src: "assets/official/maps/map-moonshae-isles.webp" }
+    ];
+
+    const visitedVttMaps = [
+      { title: "01. Emboscada Goblin", subtitle: "Sendero de Triboar · Día", src: "assets/official/maps/vtt-01-goblin-ambush.webp" },
+      { title: "02. Guarida de Cragmaw", subtitle: "Cavernas tras la emboscada · Día", src: "assets/official/maps/vtt-02-cragmaw-hideout.webp" },
+      { title: "03. Guarida de los Capas Rojas", subtitle: "Sótanos de la Mansión Tresendar", src: "assets/official/maps/vtt-03-redbrand-hideout.webp" },
+      { title: "04. Pozo del Viejo Búho", subtitle: "Ruinas netherinas · Día", src: "assets/official/maps/vtt-04-old-owl-well.webp" },
+      { title: "05. Ruinas de Thundertree", subtitle: "Aldea abandonada · Día", src: "assets/official/maps/vtt-05-thundertree.webp" },
+      { title: "06. Wyvern Tor (Tormentón del Guiverno)", subtitle: "Peñasco y cueva · Día", src: "assets/official/maps/vtt-06-wyvern-tor.webp" },
+      { title: "07. Castillo de Cragmaw", subtitle: "Bosque de Neverwinter · Día", src: "assets/official/maps/vtt-07-cragmaw-castle.webp" },
+      { title: "08. Cueva del Eco de las Olas", subtitle: "Templo de Dumathoin y minas", src: "assets/official/maps/vtt-08-wave-echo-cave.webp" }
+    ];
+
     return `
       <div class="section-header">
         <h2>Atlas Interactivo de Faerûn</h2>
@@ -785,23 +823,16 @@
         ></iframe>
       </div>
       <div class="section-header">
-        <h2>Mapas Oficiales (Sin Spoilers)</h2>
+        <h2>Mapas Oficiales y Atlas (Sin Spoilers)</h2>
       </div>
       <div class="cards-grid" style="margin-bottom:24px;">
-        <article class="card">
-          <h3>Phandalin</h3>
-          <div class="role">Mapa oficial del pueblo (pulsa para abrir en grande)</div>
-          <a href="assets/official/map-phandalin.webp" target="_blank" rel="noopener">
-            <img class="map-thumb" src="assets/official/map-phandalin.webp" alt="Mapa de Phandalin" />
-          </a>
-        </article>
-        <article class="card">
-          <h3>Región de Phandalin</h3>
-          <div class="role">Costa de la Espada y Sendero de Triboar</div>
-          <a href="assets/official/map-region.webp" target="_blank" rel="noopener">
-            <img class="map-thumb" src="assets/official/map-region.webp" alt="Mapa de la región de Phandalin" />
-          </a>
-        </article>
+        ${officialMaps.map(renderMapCard).join('')}
+      </div>
+      <div class="section-header">
+        <h2>Escenarios y Mapas VTT Visitados</h2>
+      </div>
+      <div class="cards-grid" style="margin-bottom:24px;">
+        ${visitedVttMaps.map(renderMapCard).join('')}
       </div>
       <div class="section-header">
         <h2>Lugares Visitados y Mencionados</h2>
