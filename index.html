@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Crónicas de Faerûn — Códice de Campaña</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-crest" aria-hidden="true">⚔</div>
+        <div>
+          <div class="brand-title">Crónicas de Faerûn</div>
+          <div class="brand-sub">Códice del Jugador · Sin Spoilers</div>
+        </div>
+      </div>
+
+      <nav class="nav" id="main-nav">
+        <button class="nav-item active" data-section="overview">Portada y Estado</button>
+        <button class="nav-item" data-section="characters">Personajes y PNJs</button>
+        <button class="nav-item" data-section="factions">Fama y Facciones</button>
+        <button class="nav-item" data-section="quests">Misiones</button>
+        <button class="nav-item" data-section="rumors">Pistas y Rumores</button>
+        <button class="nav-item" data-section="adventures">Aventuras e Hitos</button>
+        <button class="nav-item" data-section="catalog">Catálogo de Aventuras</button>
+        <button class="nav-item" data-section="library">Mi Biblioteca</button>
+        <button class="nav-item" data-section="timeline">Cronología</button>
+        <button class="nav-item" data-section="locations">Lugares y Mapas</button>
+        <button class="nav-item" data-section="loot">Botín y Objetos</button>
+        <button class="nav-item" data-section="log">Registro original</button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="meta-pill" id="sidebar-date">23 de Ches, 1492 DR</div>
+        <p class="sidebar-note">
+          Auditado exclusivamente desde <code>foundry-chat-log.txt</code>. Cero secretos del DM.
+        </p>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="menu-btn" id="menu-btn" aria-label="Abrir menú">☰</button>
+        <div class="search-wrap">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input
+            type="search"
+            id="global-search"
+            placeholder="Buscar personaje, cita, misión o pista (ej. Barthen, Tomas, Illefarn)..."
+            autocomplete="off"
+          />
+          <kbd class="kbd">/</kbd>
+        </div>
+      </header>
+
+      <div id="search-results" class="content hidden"></div>
+      <div id="view-container" class="content"></div>
+    </main>
+  </div>
+
+  <div id="detail-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-panel">
+      <button class="modal-close" id="modal-close" aria-label="Cerrar ficha">✕</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="data/chat-log.js"></script>
+  <script src="data/campaign-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
