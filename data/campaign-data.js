@@ -4,12 +4,12 @@ window.CAMPAIGN_DATA = window.CAMPAIGN_DATA || {};
 const CAMPAIGN_META = {
   title: "Crónicas de Faerûn",
   subtitle: "Códice de Campaña · Registro del Jugador",
-  currentDateHarptos: "23 de Ches, 1492 DR (mañana, ~08:00)",
-  currentLocation: "Taberna de la Madera a la Deriva (Driftwood Tavern) · Neverwinter",
-  lastSessionDate: "16 de diciembre de 2026",
+  currentDateHarptos: "23 de Ches, 1492 DR (mediodía)",
+  currentLocation: "Catacumbas occidentales de Neverwinter · Cripta de los Cantores Silenciados",
+  lastSessionDate: "20 de diciembre de 2026",
   partyLevelSummary: "Krolin, Garrett, Valeria y Alden (Nivel 5)",
   companyName: "Compañía de Faerûn",
-  immediateSituation: "Tras dejar El León Dorado la noche del 22 de Ches para cenar en la concurrida Taberna de la Madera a la Deriva (2 po), escuchasteis tres rumores (una sacerdotisa de Selûne buscando escolta al este de Aguas Profundas, lobos y tensiones en Amphail, y luces y torres extrañas entre el Bosque Alto y el Valle del Dessarin). Al salir de patrulla nocturna (dejando a Alden en la posada), hallasteis a la exploradora Kevori Fearnehart junto al cadáver de su hermano Delvin, agente de Lord Neverember, muerto por una puñalada con residuo necrótico. Recogisteis un globo ocular reseco (magia de Adivinación) y una nota con «Salve al Inmortal», que Alden identificó como una brújula ritual hacia una guarida de cultistas de Vecna. Tras completar un Descanso Largo (4 po), amanecéis el 23 de Ches (~08:00) en la habitación de Alden listos para pronunciar la frase o pasar antes por el mercado a buscar un diamante de 300 po."
+  immediateSituation: "Tras comprar un diamante de 300 po para Revivir y suministros para Alden en el Enclave del Protector, Alden invocó a su familiar búho Céfiro (~10:11) y activó el globo ocular con «Salve al Inmortal», guiando al grupo hacia unas catacumbas ocultas en las ruinas occidentales de Neverwinter. Allí restaurasteis la identidad y la paz del espectro Chanelle Hallwinter (que purificó y os regaló su Escudo +1, equipado por Valeria hasta CA 18, y os contó que Delvin huyó de un encapuchado de túnica gris). Después limpiasteis la Cripta de los Cantores Silenciados derrotando a dos tumularios, tres necrófagos y cuatro zombis mientras Krolin reconsagraba el altar de Oghma. Ante vosotros aguarda una puerta doble de piedra verdosa con una calavera cuya cuenca vacía encaja con el tamaño exacto de un globo ocular."
 };
 
 const CHARACTERS = [
@@ -1107,6 +1107,24 @@ const CHARACTERS = [
     lineRanges: [[5722, 5747], [5763, 5763]],
     related: ["kevori_fearnehart", "krolin", "valeria", "alden"],
     tags: ["Fallecido", "Neverwinter", "Vecna"]
+  },
+  {
+    id: "chanelle_hallwinter",
+    name: "Chanelle Hallwinter",
+    role: "Caballero de la casa Hallwinter (Espíritu en paz)",
+    category: "npc",
+    status: "En paz en la rotonda de las catacumbas (23 de Ches)",
+    firstSeen: "20 dic 2026 (23 de Ches) · Catacumbas occidentales de Neverwinter",
+    lastSeen: "23 de Ches · Rotonda cineraria",
+    arc: "Neverwinter · Culto del Inmortal",
+    summary: "Antigua dama caballero del linaje Hallwinter (pariente lejana de Sildar) cuyo espectro sin rostro vagaba sin recordar su nombre en la rotonda cineraria. Al mostrarle su escudo y el guardapelo dorado de su amada Makalia («Mi querida Chanelle»), recuperó sus recuerdos, purificó el Escudo +1 de Chanelle Hallwinter para el grupo y pidió hacer llegar noticias suyas a Sildar Hallwinter.",
+    quotes: [
+      "«Chanelle... Sí. Yo soy Chanelle Hallwinter... y Makalia era mi amor. Gracias, viajeros, por devolverme mi nombre.»",
+      "«Si algún día veis a mi pariente Sildar Hallwinter, decidle que el nombre de nuestra casa sigue honrado y que Chanelle ha encontrado la paz.»"
+    ],
+    lineRanges: [[5927, 5975]],
+    related: ["sildar", "krolin", "valeria", "alden"],
+    tags: ["Neverwinter", "Hallwinter", "Aliado"]
   }
 ];
 
@@ -1274,10 +1292,22 @@ const QUESTS = [
     status: "active",
     giver: "Kevori Fearnehart (en nombre de Lord Neverember)",
     reward: "Recompensa de Lord Neverember (mayor si se captura a los sectarios con vida)",
-    summary: "La noche del 22 de Ches hallasteis a Kevori junto al cuerpo de su hermano Delvin, asesinado con magia necrótica tras infiltrarse en un culto oculto en Neverwinter. Recogisteis su globo ocular reseco de Adivinación y la nota «Salve al Inmortal», identificados por Alden como una brújula ritual hacia una guarida vinculada a Vecna.",
-    nextStep: "Mañana del 23 de Ches (~08:00) en la habitación de Alden (Taberna de la Madera a la Deriva): pronunciar «Salve al Inmortal» sobre el globo ocular o buscar antes un diamante de 300 po y suministros.",
-    lineRanges: [[5722, 5785]],
-    related: ["kevori_fearnehart", "delvin_fearnehart", "krolin", "alden", "valeria"]
+    summary: "La mañana del 23 de Ches comprasteis un diamante de 300 po y suministros para Alden, quien invocó a su familiar búho Céfiro y activó el globo ocular con «Salve al Inmortal». El rastro os llevó a unas catacumbas occidentales en Neverwinter: allí devolvisteis la paz a Chanelle Hallwinter (que os regaló su Escudo +1 y vio huir a Delvin de un encapuchado de túnica gris) y purificasteis la Cripta de los Cantores Silenciados consagrando el altar de Oghma.",
+    nextStep: "Ante la puerta doble de piedra verdosa al sur de la Cripta de Oghma, junto a la calavera con una cuenca vacía del tamaño exacto de un globo ocular.",
+    lineRanges: [[5722, 6406]],
+    related: ["kevori_fearnehart", "delvin_fearnehart", "chanelle_hallwinter", "krolin", "alden", "valeria"]
+  },
+  {
+    id: "q_chanelle_sildar",
+    adventureId: "adv_vecna_nest",
+    title: "Llevar noticias de Chanelle Hallwinter a Sildar",
+    status: "active",
+    giver: "Chanelle Hallwinter",
+    reward: "Gratitud de la casa Hallwinter (ya otorgó su Escudo +1)",
+    summary: "Tras devolverle su nombre y el recuerdo de Makalia en las catacumbas occidentales de Neverwinter, el espíritu de Chanelle Hallwinter os pidió que, cuando volváis a ver a Sildar Hallwinter, le hagáis saber que el nombre de su casa sigue honrado y que Chanelle ha encontrado la paz.",
+    nextStep: "Comunicarlo a Sildar Hallwinter la próxima vez que os reunáis con él en Phandalin.",
+    lineRanges: [[5965, 5975]],
+    related: ["chanelle_hallwinter", "sildar", "valeria", "krolin"]
   }
 ];
 
@@ -1438,9 +1468,9 @@ const ADVENTURES = [
     status: "En curso (Nivel 5 adaptado)",
     dates: "16 dic 2026 – en curso (22–23 de Ches, 1492 DR)",
     region: "Neverwinter (Taberna de la Madera a la Deriva y bajos fondos)",
-    highlight: "Hallazgo de Kevori y del cadáver de Delvin Fearnehart, recuperación del globo ocular reseco de Adivinación y de la nota «Salve al Inmortal» identificada por Alden.",
+    highlight: "Diamante de 300 po, ritual de Céfiro, rastro del globo ocular hasta las catacumbas occidentales, paz de Chanelle Hallwinter (Escudo +1) y purificación de la Cripta de los Cantores Silenciados ante la puerta verdosa.",
     image: "assets/official/catalog/ddb-vecna-nest.jpg",
-    lineRanges: [[5721, 5785]]
+    lineRanges: [[5721, 6406]]
   }
 ];
 
@@ -1600,6 +1630,14 @@ const TIMELINE = [
     title: "Amanecer en Neverwinter y decisión ante el globo ocular",
     text: "La compañía despierta al completo en Nivel 5 real (con adaptación táctica de encuentros) en la habitación de Alden en la Taberna de la Madera a la Deriva, lista para activar el globo ocular con «Salve al Inmortal» o buscar antes un diamante de 300 po en la ciudad.",
     lineRanges: [[5769, 5785]]
+  },
+  {
+    id: "tl_23_ches_catacumbas",
+    day: "18–20 dic 2026",
+    harptos: "23 de Ches, 1492 DR (mañana y mediodía)",
+    title: "Catacumbas de Neverwinter, Chanelle Hallwinter y Cripta de Oghma",
+    text: "Tras adquirir el diamante de 300 po y suministros, Alden invocó a su familiar búho Céfiro (~10:11) y activó la brújula ritual («Salve al Inmortal»). El rastro condujo a unas catacumbas occidentales: en las tumbas Hallwinter-Makalia recuperaron el guardapelo dorado, 5 varitas de incienso y un pergamino de Protección contra el bien y el mal, devolviendo la paz a Chanelle Hallwinter (que purificó su Escudo +1 para Valeria y reveló que Delvin huyó de un encapuchado de túnica gris). Luego limpiaron la Cripta de los Cantores Silenciados derrotando a 2 tumularios, 3 necrófagos y 4 zombis al consagrar el altar de Oghma, quedando ante la puerta doble verdosa sellada por una calavera con una cuenca vacía.",
+    lineRanges: [[5786, 6406]]
   }
 ];
 
@@ -1624,10 +1662,15 @@ const LOCATIONS = [
   { name: "Conyberry y Guarida de Agatha", region: "Noreste del Sendero de Triboar / Bosque de Neverwinter", note: "Aldea en ruinas junto al camino y cúpula de ramas donde habita la banshee Agatha." },
   { name: "Posada El Descanso del Norte", region: "Camino Alto (a 1 jornada al sur de Neverwinter)", note: "Posta de viajeros donde la compañía cenó y descansó la noche del 21 de Ches, recogiendo rumores del puerto." },
   { name: "Neverwinter (Enclave del Protector, Salón de la Justicia y Distrito del Muelle)", region: "Costa de la Espada", note: "La Joya del Norte. Sede del Capitán Merrick Thorne (Alianza de los Lores), del Almacén de la Casa Vandar, la Esclusa Vieja y la posada El León Dorado." },
-  { name: "Taberna de la Madera a la Deriva (Driftwood Tavern)", region: "Neverwinter", note: "Concurrida taberna construida con maderas de navíos varados, punto de encuentro de aventureros y rumores. La compañía cenó y descansó allí la noche del 22 al 23 de Ches (2 po cena + 4 po alojamiento)." }
+  { name: "Taberna de la Madera a la Deriva (Driftwood Tavern)", region: "Neverwinter", note: "Concurrida taberna construida con maderas de navíos varados, punto de encuentro de aventureros y rumores. La compañía cenó y descansó allí la noche del 22 al 23 de Ches (2 po cena + 4 po alojamiento)." },
+  { name: "Catacumbas occidentales de Neverwinter", region: "Ruinas occidentales de Neverwinter", note: "Subterráneos ocultos tras tablas mohosas en un callejón al oeste. Albergan una cámara inundada, las tumbas de Chanelle Hallwinter y la maga élfica Makalia, la rotonda cineraria y la Cripta de los Cantores Silenciados (altar de Oghma purificado) ante una puerta doble verdosa." }
 ];
 
 const LOOT_AND_CLUES = [
+  { name: "Escudo +1 de Chanelle Hallwinter", type: "Objeto mágico (+1 CA adicional, sin sintonía)", note: "Purificado por el espíritu de Chanelle Hallwinter el 23 de Ches tras restaurarle su nombre y entregarle el guardapelo de Makalia. Equipado por Valeria (CA 18).", lineRanges: [[5959, 5980]] },
+  { name: "Pergamino de Protección contra el bien y el mal, 5 varitas de incienso y bolsa de componentes", type: "Pergamino mágico y suministros", note: "Hallados en los estantes de la tumba de Makalia el 23 de Ches (el pergamino en un compartimento oculto de un tomo; las 5 varitas de 10 po c/u y la bolsa para Alden).", lineRanges: [[5945, 5957]] },
+  { name: "Diamante de 300 po (componente de Revivir)", type: "Gema / Componente material", note: "Adquirido la mañana del 23 de Ches al Maestro lapidario en el Enclave del Protector; custodiado por Valeria para casos de emergencia.", lineRanges: [[5786, 5795]] },
+  { name: "Puerta doble verdosa y calavera con cuenca vacía", type: "Pista / Umbral sellado", note: "Al sur de la Cripta de los Cantores Silenciados (23 de Ches): doble puerta sin cerradura junto a una calavera sonriente con un ojo enjoyado y la otra cuenca vacía del tamaño exacto del globo ocular de Delvin.", lineRanges: [[6390, 6406]] },
   { name: "Globo ocular reseco y nota «Salve al Inmortal»", type: "Reliquia de Adivinación · Pista clave", note: "Recogidos la noche del 22 de Ches junto al cuerpo de Delvin Fearnehart. Alden (Arcana 28) confirmó que es una brújula ritual y llave de paso encantada con Adivinación que apunta hacia la guarida de cultistas de Vecna al pronunciar «Salve al Inmortal».", lineRanges: [[5724, 5755]] },
   { name: "Salvoconducto, Llaves, Nota de V. y Libros de ruta de la Esclusa Vieja", type: "Documentos clave y recompensa (400 po)", note: "Salvoconducto del Distrito del Muelle (Alianza de los Lores), llaves de hierro de la Esclusa Vieja, nota incriminatoria de V. y libros de ruta de Vesper entregados al Capitán Thorne el 22 de Ches (+400 po; bolsa común: 15 ppt, 2.615 po, 488 pe, 881 pp, 101 pc).", lineRanges: [[5424, 5428], [5628, 5631], [5681, 5685]] },
   { name: "Escritura de posesión de la Mansión Tresendar", type: "Documento clave · Bastión", note: "Sellada el 20 de Ches por Harbin Wester a nombre de Krolin con derecho de residencia para toda la compañía (250 po pagadas a Elmar Barthen para ~25 días de obra).", lineRanges: [[5280, 5330]] },
