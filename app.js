@@ -783,7 +783,9 @@
 
   function renderLocations() {
     const officialMaps = [
-      { title: "Faerûn (Reinos Olvidados)", subtitle: "Mapa general del continente", src: "assets/official/maps/map-faerun-general.webp" },
+      { title: "Faerûn (Reinos Olvidados · 8K)", subtitle: "Mapa general completo con lugares y regiones", src: "assets/official/maps/map-faerun-general.webp" },
+      { title: "Costa de la Espada (Oficial)", subtitle: "Ciudades y rutas de la Costa de la Espada", src: "assets/official/maps/map-sword-coast-player.jpg" },
+      { title: "El Norte (The North)", subtitle: "Mapa oficial para jugadores", src: "assets/official/maps/map-the-north-player.jpg" },
       { title: "Región de Phandalin", subtitle: "Costa de la Espada y Sendero de Triboar", src: "assets/official/map-region.webp" },
       { title: "Phandalin", subtitle: "Mapa oficial del pueblo", src: "assets/official/map-phandalin.webp" },
       { title: "Puerta de Baldur (Baldur's Gate)", subtitle: "Mapa urbano para jugadores", src: "assets/official/maps/map-baldurs-gate.jpg" },
