@@ -800,6 +800,8 @@
     ];
 
     const visitedVttMaps = [
+      { title: "00a. Cueva de los Kóbolds (Dagger Danger)", subtitle: "Cuevas del Caos · Tierras Fronterizas", src: "assets/official/maps/vtt-00a-kobold-cave.jpg" },
+      { title: "00b. Madrigueras Goblin (Goblin Trouble)", subtitle: "Cuevas del Caos · Tierras Fronterizas", src: "assets/official/maps/vtt-00b-goblin-warrens.jpg" },
       { title: "01. Emboscada Goblin", subtitle: "Sendero de Triboar · Día", src: "assets/official/maps/vtt-01-goblin-ambush.webp" },
       { title: "02. Guarida de Cragmaw", subtitle: "Cavernas tras la emboscada · Día", src: "assets/official/maps/vtt-02-cragmaw-hideout.webp" },
       { title: "03. Guarida de los Capas Rojas", subtitle: "Sótanos de la Mansión Tresendar", src: "assets/official/maps/vtt-03-redbrand-hideout.webp" },
