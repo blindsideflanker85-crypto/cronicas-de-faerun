@@ -3344,6 +3344,72 @@ const ADVENTURE_CATALOG = [
     "intro": "Desenlace de la serie de Leilon para niveles 11–12 en la Costa de la Espada.",
     "location": "Leilon (Costa de la Espada)",
     "locationGroup": "Costa de la Espada"
+  },
+  {
+    "id": "ddb_quickplay_heroes_of_baldurs_gate_gem_mine",
+    "title": "Heroes of Baldur's Gate — Gem Mine",
+    "collection": "Campañas y Aventuras",
+    "levelMin": 4,
+    "levelMax": 4,
+    "levels": "Nivel 4",
+    "status": "available",
+    "adventureId": null,
+    "image": "assets/official/catalog/ddb-frozen-sick.jpg",
+    "setting": "Reinos Olvidados (Faerûn)",
+    "region": "Icewind Dale",
+    "durationHours": 2.5,
+    "themes": [
+      "Icewind Dale",
+      "Mazmorreo",
+      "Quick Play"
+    ],
+    "intro": "Termalaine, en el Valle del Viento Helado, sufre incursiones de extrañas criaturas. El alcalde solicita ayuda para investigar la antigua Mina de Gemas y sellar su pozo.",
+    "location": "Termalaine (Icewind Dale)",
+    "locationGroup": "Valle del Viento Helado"
+  },
+  {
+    "id": "ddb_quickplay_dice_hard",
+    "title": "Dice Hard",
+    "collection": "Campañas y Aventuras",
+    "levelMin": 1,
+    "levelMax": 1,
+    "levels": "Nivel 1",
+    "status": "available",
+    "adventureId": null,
+    "image": "assets/official/catalog/ddb-deadfall-press.png",
+    "setting": "Especial Festivo",
+    "region": "Polo Norte (Especial Festivo)",
+    "durationHours": 3.5,
+    "themes": [
+      "Festivo",
+      "Sigilo",
+      "Quick Play"
+    ],
+    "intro": "Especial festivo de invierno: unos invitados a la fiesta anual del Polo Norte quedan atrapados cuando unos asaltantes toman el taller de San Nicolás.",
+    "location": "Polo Norte (Especial Festivo)",
+    "locationGroup": "Otros mundos / Planos"
+  },
+  {
+    "id": "ddb_quickplay_goblin_birthday_party",
+    "title": "Goblin Birthday Party",
+    "collection": "Campañas y Aventuras",
+    "levelMin": 1,
+    "levelMax": 3,
+    "levels": "Nivel 1+",
+    "status": "available",
+    "adventureId": null,
+    "image": "assets/official/catalog/ddb-bq-goblin-trouble.jpg",
+    "setting": "Reinos Olvidados (Faerûn)",
+    "region": "Costa de la Espada / Borderlands",
+    "durationHours": 2.5,
+    "themes": [
+      "Exploración",
+      "Humor",
+      "Quick Play"
+    ],
+    "intro": "En un barranco boscoso, unos cantos desafinados delatan una cueva tomada por trasgos en plena celebración. Exploración, ingenio y combate rápido.",
+    "location": "Cuevas del Caos (Bosque)",
+    "locationGroup": "Costa de la Espada"
   }
 ];
 
@@ -4139,6 +4205,33 @@ const MY_LIBRARY = [
         "source":  "D\u0026D Beyond",
         "region":  "Costa de la Espada",
         "image":  "assets/official/catalog/ddb-divine-contention.jpg",
+        "inCatalog":  true
+    },
+    {
+        "id":  "ddb_quickplay_heroes_of_baldurs_gate_gem_mine",
+        "title":  "Heroes of Baldur's Gate — Gem Mine",
+        "category":  "Aventuras y Campañas",
+        "source":  "D\u0026D Beyond (Quick Play)",
+        "region":  "Icewind Dale",
+        "image":  "assets/official/catalog/ddb-frozen-sick.jpg",
+        "inCatalog":  true
+    },
+    {
+        "id":  "ddb_quickplay_dice_hard",
+        "title":  "Dice Hard",
+        "category":  "Aventuras y Campañas",
+        "source":  "D\u0026D Beyond (Quick Play)",
+        "region":  "Polo Norte (Especial Festivo)",
+        "image":  "assets/official/catalog/ddb-deadfall-press.png",
+        "inCatalog":  true
+    },
+    {
+        "id":  "ddb_quickplay_goblin_birthday_party",
+        "title":  "Goblin Birthday Party",
+        "category":  "Aventuras y Campañas",
+        "source":  "D\u0026D Beyond (Quick Play)",
+        "region":  "Costa de la Espada / Borderlands",
+        "image":  "assets/official/catalog/ddb-bq-goblin-trouble.jpg",
         "inCatalog":  true
     }
 ];
