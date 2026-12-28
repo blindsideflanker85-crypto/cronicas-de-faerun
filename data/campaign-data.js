@@ -4,12 +4,12 @@ window.CAMPAIGN_DATA = window.CAMPAIGN_DATA || {};
 const CAMPAIGN_META = {
   title: "Crónicas de Faerûn",
   subtitle: "Códice de Campaña · Registro del Jugador",
-  currentDateHarptos: "23 de Ches, 1492 DR (mediodía)",
-  currentLocation: "Catacumbas occidentales de Neverwinter · Cripta de los Cantores Silenciados",
-  lastSessionDate: "20 de diciembre de 2026",
+  currentDateHarptos: "23 de Ches, 1492 DR (tarde)",
+  currentLocation: "Neverwinter · Enclave del Protector / Salón de la Justicia",
+  lastSessionDate: "28 de diciembre de 2026",
   partyLevelSummary: "Krolin, Garrett, Valeria y Alden (Nivel 5)",
   companyName: "Compañía de Faerûn",
-  immediateSituation: "Tras comprar un diamante de 300 po para Revivir y suministros para Alden en el Enclave del Protector, Alden invocó a su familiar búho Céfiro (~10:11) y activó el globo ocular con «Salve al Inmortal», guiando al grupo hacia unas catacumbas ocultas en las ruinas occidentales de Neverwinter. Allí restaurasteis la identidad y la paz del espectro Chanelle Hallwinter (que purificó y os regaló su Escudo +1, equipado por Valeria hasta CA 18, y os contó que Delvin huyó de un encapuchado de túnica gris). Después limpiasteis la Cripta de los Cantores Silenciados derrotando a dos tumularios, tres necrófagos y cuatro zombis mientras Krolin reconsagraba el altar de Oghma. Ante vosotros aguarda una puerta doble de piedra verdosa con una calavera cuya cuenca vacía encaja con el tamaño exacto de un globo ocular."
+  immediateSituation: "Tras abrir la puerta verdosa con el globo ocular de Delvin, la Compañía de Faerûn desmanteló la célula de Vecna oculta bajo Neverwinter: derrotó a tres cienos no-muertos, recuperó dos Pociones de Curación Mayor y las notas de Zalryr en la biblioteca, capturó vivos a dos cultistas en los dormitorios y, disfrazados con túnicas grises, irrumpieron en la cámara del ritual donde abatieron a dos cultistas y dos sombras y forzaron la rendición de Zalryr. Una aparición espectral de Vecna marcó al grupo con dones sobrenaturales (Charm of the Creeping Hand para Krolin y Garrett; Charm of the Eldritch Eye para Valeria y Alden). Tras interrogar a Zalryr, entregaron al líder y sus notas al Capitán Merrick Thorne (+1 Fama con la Alianza de los Lores, total 5), informaron a Kevori Fearnehart en el Salón de la Justicia y cobraron 580 po de Lord Neverember (bolsa común: 3.444 po). Queda la tarde libre en Neverwinter para descansar (recuperar el drenaje de Fuerza de Krolin y Garrett) y decidir el siguiente paso."
 };
 
 const CHARACTERS = [
@@ -22,7 +22,7 @@ const CHARACTERS = [
     category: "active_party",
     status: "Activo · Líder de la Compañía",
     firstSeen: "21 nov 2026 · Fuerte de las Tierras Fronterizas",
-    lastSeen: "23 de Ches (mañana, ~08:00) · Taberna de la Madera a la Deriva (Neverwinter)",
+    lastSeen: "23 de Ches (tarde) · Enclave del Protector (Neverwinter)",
     arc: "Toda la campaña",
     summary: "Protagonista y explorador curtido (humano, 41 años, trasfondo Guía). Subió a Nivel 5 el 19 de Ches tras abatir a Nezznar la Araña Negra y rescatar a Nundro Rockseeker en la Cueva del Oleaje. Titular de la escritura de la Mansión Tresendar como Bastión de la Compañía.",
     facts: [
@@ -31,7 +31,8 @@ const CHARACTERS = [
       "Recuperó la espada larga Talon (+1) en la grieta bajo Tresendar y abatió con su arco a Nezznar la Araña Negra en el Templo de Dumathoin.",
       "Consiguió con respeto e ingenio que la banshee Agatha aceptara tres frascos de perfume fino y revelara el nombre del hechicero netherino Dresina.",
       "Firmó el 20 de Ches la escritura de posesión de la Mansión Tresendar (250 po a Elmar Barthen para su reforma en ~25 días) con residencia para toda la compañía.",
-      "La noche del 22 de Ches patrulló Neverwinter junto a Garrett y Valeria, recogió el globo ocular reseco de Delvin Fearnehart (detectando magia de Adivinación) y dio su palabra a Kevori de investigar el asesinato."
+      "La noche del 22 de Ches patrulló Neverwinter junto a Garrett y Valeria, recogió el globo ocular reseco de Delvin Fearnehart (detectando magia de Adivinación) y dio su palabra a Kevori de investigar el asesinato.",
+      "El 23 de Ches lideró el asalto a la célula de Vecna bajo Neverwinter, abrió la cajita de ébano de la biblioteca (2 Pociones de Curación Mayor), recibió el don sobrenatural Charm of the Creeping Hand (5 usos) de la aparición de Vecna y entregó vivo a Zalryr al Capitán Merrick Thorne."
     ],
     quotes: [
       "«Primero de todo os agradezco la confianza como líder del grupo pero por favor todos aquí estamos al mismo nivel. Vuestras opiniones y decisiones pesan tanto como las mías.»",
@@ -49,14 +50,15 @@ const CHARACTERS = [
     category: "active_party",
     status: "Activo · Compañero",
     firstSeen: "29 nov 2026 · Posada del Viajero",
-    lastSeen: "23 de Ches (mañana, ~08:00) · Taberna de la Madera a la Deriva (Neverwinter)",
+    lastSeen: "23 de Ches (tarde) · Enclave del Protector (Neverwinter)",
     arc: "Camino a Phandalin, Phandalin, Thundertree, Cragmaw, Tierras del Este y Cueva del Oleaje",
     summary: "Guerrero humano veterano de barba entrecana, cota de mallas, Talon, mandoble y Capa de Protección (+1 CA y salvaciones). Subió a Nivel 5 el 19 de Ches tras la Cueva del Oleaje.",
     facts: [
       "Subió a Nivel 3 el 9 de Ches, a Nivel 4 el 13 de Ches y alcanzó el Nivel 5 el 19 de Ches tras rescatar a Nundro y derrotar a Nezznar.",
       "En la Cueva del Oleaje se sintonizó con la Capa de Protección hallada junto a Tharden Rockseeker y remató a la serpiente constrictora gigante del estanque oscuro.",
       "Bloqueó las presas de agua en Cragmaw Hideout, detectó al nothic bajo Tresendar, sostuvo el umbral frente a los osgos de Nosk y aguantó en vanguardia frente a Nezznar y sus osgos.",
-      "Krolin lo bautizó jocosamente como «nuestro padre de batallas» y «Abuelo»."
+      "Krolin lo bautizó jocosamente como «nuestro padre de batallas» y «Abuelo».",
+      "El 23 de Ches disipó con Talon una de las sombras de Zalryr (sufriendo drenaje de Fuerza), recibió el don Charm of the Creeping Hand (5 usos) y frenó junto a Valeria y Alden la tentación de ejecutar a Zalryr rendido."
     ],
     quotes: [
       "«Gundren confió en nosotros y lleva nuestros honorarios, no podemos dejarlo tirado.»",
@@ -75,13 +77,14 @@ const CHARACTERS = [
     category: "active_party",
     status: "Activa · Compañera",
     firstSeen: "1 dic 2026 · Posada del Stonehill (Phandalin)",
-    lastSeen: "23 de Ches (mañana, ~08:00) · Taberna de la Madera a la Deriva (Neverwinter)",
+    lastSeen: "23 de Ches (tarde) · Enclave del Protector (Neverwinter)",
     arc: "Phandalin, Cragmaw, Thundertree, Tierras del Este y Cueva del Oleaje",
-    summary: "Clériga itinerante llegada desde Neverwinter en busca del convoy médico y el acólito Tomas. Sintonizada con el Anillo de Protección de Hamun Kost. Alcanzó el Nivel 5 el 19 de Ches tras la Cueva del Oleaje.",
+    summary: "Clériga itinerante llegada desde Neverwinter en busca del convoy médico y el acólito Tomas. Sintonizada con el Anillo de Protección de Hamun Kost y equipada con el Escudo +1 de Chanelle Hallwinter (CA 18). Alcanzó el Nivel 5 el 19 de Ches tras la Cueva del Oleaje.",
     facts: [
       "Sirve a la Orden de la Luz Serena; busca al acólito Tomas, de quien Sildar confirmó el 18 de Ches que no estaba entre los caídos del asalto en Triboar.",
       "Subió a Nivel 3 el 9 de Ches, a Nivel 4 el 13 de Ches (War Caster) y alcanzó el Nivel 5 el 19 de Ches tras derrotar a Nezznar y sanar a Nundro Rockseeker.",
-      "La mañana del 20 de Ches consagró y purificó los sótanos y la cripta de la Mansión Tresendar antes de partir hacia Neverwinter."
+      "La mañana del 20 de Ches consagró y purificó los sótanos y la cripta de la Mansión Tresendar antes de partir hacia Neverwinter.",
+      "El 23 de Ches identificó el símbolo de Vecna, forzó la rendición de dos cultistas, remató a Zalryr hasta hacerlo rendirse con Llama Sagrada y recibió el don Charm of the Eldritch Eye (3 usos de Clairvoyance)."
     ],
     quotes: [
       "«Hace casi dos décimos, un pequeño convoy con medicinas para las granjas del sur —y un joven acólito llamado Tomas que viajaba con ellos— desapareció sin dejar rastro entre el Camino Alto y el Sendero de Triboar.»",
@@ -99,14 +102,15 @@ const CHARACTERS = [
     category: "active_party",
     status: "Activo · Compañero",
     firstSeen: "2 dic 2026 · Huerto de Daran Edermath (Phandalin)",
-    lastSeen: "23 de Ches (mañana, ~08:00) · Taberna de la Madera a la Deriva (Neverwinter)",
+    lastSeen: "23 de Ches (tarde) · Enclave del Protector (Neverwinter)",
     arc: "Phandalin, Cragmaw, Thundertree, Tierras del Este y Cueva del Oleaje",
     summary: "Joven mago erudito avalado por la hermana Garaele y Daran Edermath, sintonizado con el Bastón de Defensa y portador de la Varita de Proyectiles Mágicos. Alcanzó el Nivel 5 el 19 de Ches.",
     facts: [
       "Subió a Nivel 3 el 9 de Ches, a Nivel 4 el 13 de Ches y alcanzó el Nivel 5 el 19 de Ches tras la Cueva del Oleaje.",
       "En la Cueva del Oleaje recuperó con Mano de Mago la Varita de Proyectiles Mágicos del fondo del estanque oscuro, castigó a Nezznar con sus proyectiles y remató al último osgo.",
       "Identificó el carácter psiónico-aberrante de los goblins grises con cristal incrustado en el cráneo.",
-      "La noche del 22 de Ches en la Taberna de la Madera a la Deriva examinó el globo ocular reseco (Conocimiento Arcano 28) e identificó la reliquia como una brújula ritual de Adivinación vinculada a Vecna («El Inmortal»)."
+      "La noche del 22 de Ches en la Taberna de la Madera a la Deriva examinó el globo ocular reseco (Conocimiento Arcano 28) e identificó la reliquia como una brújula ritual de Adivinación vinculada a Vecna («El Inmortal»).",
+      "El 23 de Ches descifró los pergaminos de Zalryr en la biblioteca (Investigación 26), recibió el don Charm of the Eldritch Eye (3 usos de Clairvoyance) e interrogó a Zalryr (Persuasión 19) sobre las otras células bajo Neverwinter."
     ],
     quotes: [
       "«Soy mago, señor. No tengo la fuerza de vuestro guerrero ni la fe de la clériga, pero puedo protegerme con magia, abrir brecha a distancia con proyectiles y fuego arcano... Si me aceptáis para ir a rescatar a Gundren y a su escolta, no pido oro.»"
@@ -1003,17 +1007,19 @@ const CHARACTERS = [
     category: "allies",
     status: "Activo · Contacto de confianza",
     firstSeen: "15 dic 2026 (22 de Ches) · Enclave del Protector",
-    lastSeen: "22 de Ches (anochecer) · Salón de la Justicia (Neverwinter)",
-    arc: "Neverwinter · Distrito del Muelle",
-    summary: "Oficial marcial de capa azul y plata que recibió la carta de recomendación de Sildar Hallwinter. Encomendó a la Compañía de Faerûn desmantelar los robos en el Distrito del Muelle (400 po) y compartió el resumen de la declaración judicial de Iarno Albrek.",
+    lastSeen: "23 de Ches (mediodía) · Enclave del Protector (Neverwinter)",
+    arc: "Neverwinter · Distrito del Muelle y Culto del Inmortal",
+    summary: "Oficial marcial de capa azul y plata que recibió la carta de recomendación de Sildar Hallwinter. Encomendó desmantelar los robos del Distrito del Muelle (400 po), compartió la declaración de Iarno Albrek y el 23 de Ches recibió con vida a Zalryr y las notas del culto de Vecna (+1 Fama con la Alianza de los Lores, total 5).",
     facts: [
       "Emitió el Salvoconducto del Distrito del Muelle y abonó 400 po tras la entrega incruenta de Vesper, Bren y los libros de ruta.",
-      "Confirmó que Iarno Albrek declaró que Nezznar actuaba por ambición propia, aunque varios trasgos cerca de Phandalin andaban obsesionados buscando fragmentos de piedra extraños."
+      "Confirmó que Iarno Albrek declaró que Nezznar actuaba por ambición propia, aunque varios trasgos cerca de Phandalin andaban obsesionados buscando fragmentos de piedra extraños.",
+      "El 23 de Ches recibió en persona a Zalryr y las notas incautadas, enviando una escuadra de la guardia a las catacumbas para asegurar a los 2 prisioneros atados y detener a los 4 durmientes."
     ],
     quotes: [
-      "«Un trabajo limpio, sin baños de sangre y con pruebas sólidas, maese Krolin. La Alianza de los Lores sabrá corresponderos como merecéis.»"
+      "«Un trabajo limpio, sin baños de sangre y con pruebas sólidas, maese Krolin. La Alianza de los Lores sabrá corresponderos como merecéis.»",
+      "«Una célula de Vecna bajo la ciudad... Esto es muy grave, Compañía de Faerûn. La Alianza de los Lores no olvidará este servicio.»"
     ],
-    lineRanges: [[5417, 5427], [5685, 5701]],
+    lineRanges: [[5417, 5427], [5685, 5701], [6850, 6865]],
     related: ["krolin", "sildar", "bren", "vesper", "iarno"],
     tags: ["Alianza de los Lores", "Neverwinter", "Oficial"]
   },
@@ -1082,15 +1088,16 @@ const CHARACTERS = [
     name: "Kevori Fearnehart",
     role: "Exploradora y agente de Lord Neverember",
     category: "allies",
-    status: "Activa · Informando en el Salón de la Justicia",
+    status: "Activa · Agradecida, preparando las exequias de Delvin",
     firstSeen: "16 dic 2026 (22 de Ches, noche) · Callejón de Neverwinter",
-    lastSeen: "22 de Ches (noche) · Rumbo al Salón de la Justicia",
+    lastSeen: "23 de Ches (tarde) · Salón de la Justicia (Neverwinter)",
     arc: "Neverwinter · Culto del Inmortal",
-    summary: "Exploradora esbelta que trabajaba junto a su hermano Delvin por encargo de Lord Neverember investigando rumores de un culto oculto en Neverwinter. Os suplicó averiguar quién mató a su hermano y recordó que Lord Neverember pagará mejor si capturáis a los sectarios con vida.",
+    summary: "Exploradora esbelta que trabajaba junto a su hermano Delvin por encargo de Lord Neverember investigando rumores de un culto oculto en Neverwinter. El 23 de Ches recibió con entereza la confirmación de que Delvin descubrió el escondite del culto antes de ser asesinado y agradeció a la compañía haber capturado vivo a Zalryr.",
     quotes: [
-      "«Os lo ruego: descubrid quién —o qué— mató a mi hermano. Yo debo volver al Salón de la Justicia para informar a Lord Neverember de lo sucedido.»"
+      "«Os lo ruego: descubrid quién —o qué— mató a mi hermano. Yo debo volver al Salón de la Justicia para informar a Lord Neverember de lo sucedido.»",
+      "«Al menos no murió en vano... y el culpable responderá vivo ante la justicia de Neverwinter. Gracias de corazón por cumplir vuestra palabra.»"
     ],
-    lineRanges: [[5722, 5745]],
+    lineRanges: [[5722, 5745], [6870, 6885]],
     related: ["krolin", "delvin_fearnehart", "valeria", "garrett"],
     tags: ["Neverwinter", "Lord Neverember", "Exploradora"]
   },
@@ -1125,6 +1132,27 @@ const CHARACTERS = [
     lineRanges: [[5927, 5975]],
     related: ["sildar", "krolin", "valeria", "alden"],
     tags: ["Neverwinter", "Hallwinter", "Aliado"]
+  },
+  {
+    id: "zalryr",
+    name: "Zalryr",
+    role: "Líder de célula del Culto de Vecna (Catacumbas de Neverwinter)",
+    category: "enemies",
+    status: "Capturado vivo · En los calabozos del Salón de la Justicia (23 de Ches)",
+    firstSeen: "28 dic 2026 (23 de Ches) · Cámara del ritual (Catacumbas occidentales)",
+    lastSeen: "23 de Ches (mediodía) · Entregado al Capitán Merrick Thorne",
+    arc: "Neverwinter · Culto del Inmortal",
+    summary: "Hombre demacrado de piel cenicienta y túnica amplia que dirigía el santuario subterráneo de Vecna. Experimentaba con rituales para arrancar secretos del alma mortal (creando cienos necróticos en sus fallos y sombras en el ritual). Tras rendirse ante la Compañía de Faerûn y presenciar la aparición espectral de Vecna, fue interrogado por Alden y entregado vivo al Capitán Merrick Thorne.",
+    facts: [
+      "Confirmó que sus acólitos cazaron a Delvin Fearnehart en los callejones tras infiltrarse en las catacumbas.",
+      "Reveló que existen otras células aisladas bajo distintos sectores de Neverwinter que reciben instrucciones selladas desde fuera de la ciudad, aunque desconoce la identidad de los demás líderes."
+    ],
+    quotes: [
+      "«Cada secta opera aislada en su propio sector de las catacumbas; no conocemos los rostros de los otros líderes, solo recibimos instrucciones selladas desde fuera de la ciudad.»"
+    ],
+    lineRanges: [[6655, 6865]],
+    related: ["krolin", "alden", "garrett", "valeria", "merrick_thorne", "delvin_fearnehart"],
+    tags: ["Enemigo", "Capturado", "Vecna", "Neverwinter"]
   }
 ];
 
@@ -1289,13 +1317,13 @@ const QUESTS = [
     id: "q_vecna_nest",
     adventureId: "adv_vecna_nest",
     title: "El asesinato de Delvin Fearnehart y el culto del «Inmortal»",
-    status: "active",
+    status: "completed",
     giver: "Kevori Fearnehart (en nombre de Lord Neverember)",
-    reward: "Recompensa de Lord Neverember (mayor si se captura a los sectarios con vida)",
-    summary: "La mañana del 23 de Ches comprasteis un diamante de 300 po y suministros para Alden, quien invocó a su familiar búho Céfiro y activó el globo ocular con «Salve al Inmortal». El rastro os llevó a unas catacumbas occidentales en Neverwinter: allí devolvisteis la paz a Chanelle Hallwinter (que os regaló su Escudo +1 y vio huir a Delvin de un encapuchado de túnica gris) y purificasteis la Cripta de los Cantores Silenciados consagrando el altar de Oghma.",
-    nextStep: "Ante la puerta doble de piedra verdosa al sur de la Cripta de Oghma, junto a la calavera con una cuenca vacía del tamaño exacto de un globo ocular.",
-    lineRanges: [[5722, 6406]],
-    related: ["kevori_fearnehart", "delvin_fearnehart", "chanelle_hallwinter", "krolin", "alden", "valeria"]
+    reward: "580 po de Lord Neverember (145 po c/u: 400 base + 100 por Zalryr vivo + 80 por 2 cultistas vivos) + Fama +1 Alianza de los Lores (total 5) + 2 Pociones de Curación Mayor",
+    summary: "Tras abrir la puerta verdosa con el globo ocular de Delvin, la compañía exploró el santuario de Vecna bajo Neverwinter, descifró las notas de Zalryr en la biblioteca, capturó vivos a dos cultistas y se infiltró disfrazada hasta la cámara del ritual. Derrotaron a dos cultistas y dos sombras y forzaron la rendición de Zalryr, momento en que una aparición de Vecna marcó al grupo con dones sobrenaturales. Entregaron vivo a Zalryr y sus notas al Capitán Merrick Thorne (enviando guardias por el resto de acólitos) y dieron cierre a Kevori Fearnehart en el Salón de la Justicia.",
+    nextStep: "Misión completada. Queda abierta la pista de las otras células aisladas bajo Neverwinter que reciben instrucciones selladas desde fuera de la ciudad.",
+    lineRanges: [[5722, 6885]],
+    related: ["kevori_fearnehart", "delvin_fearnehart", "chanelle_hallwinter", "zalryr", "merrick_thorne", "krolin", "alden", "valeria"]
   },
   {
     id: "q_chanelle_sildar",
@@ -1465,12 +1493,12 @@ const ADVENTURES = [
   {
     id: "adv_vecna_nest",
     title: "Vecna: Nest of the Eldritch Eye",
-    status: "En curso (Nivel 5 adaptado)",
-    dates: "16 dic 2026 – en curso (22–23 de Ches, 1492 DR)",
-    region: "Neverwinter (Taberna de la Madera a la Deriva y bajos fondos)",
-    highlight: "Diamante de 300 po, ritual de Céfiro, rastro del globo ocular hasta las catacumbas occidentales, paz de Chanelle Hallwinter (Escudo +1) y purificación de la Cripta de los Cantores Silenciados ante la puerta verdosa.",
+    status: "Completada (Nivel 5 adaptado)",
+    dates: "16–28 dic 2026 (22–23 de Ches, 1492 DR)",
+    region: "Neverwinter (Taberna de la Madera a la Deriva y catacumbas occidentales)",
+    highlight: "Rastro del globo ocular, paz de Chanelle Hallwinter (Escudo +1), Cripta de Oghma, infiltración con túnicas grises, derrota de sombras y rendición de Zalryr, aparición y dones de Vecna, entrega al Capitán Thorne (+1 Fama Alianza de los Lores) y 580 po de recompensa.",
     image: "assets/official/catalog/ddb-vecna-nest.jpg",
-    lineRanges: [[5721, 6406]]
+    lineRanges: [[5721, 6885]]
   }
 ];
 
@@ -1638,6 +1666,14 @@ const TIMELINE = [
     title: "Catacumbas de Neverwinter, Chanelle Hallwinter y Cripta de Oghma",
     text: "Tras adquirir el diamante de 300 po y suministros, Alden invocó a su familiar búho Céfiro (~10:11) y activó la brújula ritual («Salve al Inmortal»). El rastro condujo a unas catacumbas occidentales: en las tumbas Hallwinter-Makalia recuperaron el guardapelo dorado, 5 varitas de incienso y un pergamino de Protección contra el bien y el mal, devolviendo la paz a Chanelle Hallwinter (que purificó su Escudo +1 para Valeria y reveló que Delvin huyó de un encapuchado de túnica gris). Luego limpiaron la Cripta de los Cantores Silenciados derrotando a 2 tumularios, 3 necrófagos y 4 zombis al consagrar el altar de Oghma, quedando ante la puerta doble verdosa sellada por una calavera con una cuenca vacía.",
     lineRanges: [[5786, 6406]]
+  },
+  {
+    id: "tl_23_ches_vecna_fin",
+    day: "28 dic 2026",
+    harptos: "23 de Ches, 1492 DR (mediodía y tarde)",
+    title: "Célula de Vecna desmantelada y recompensa en Neverwinter",
+    text: "Tras descansar junto al altar de Oghma y abatir a tres cienos no-muertos en la cámara inundada, encajaron el ojo de Delvin en la calavera para descender al santuario de Vecna. En la biblioteca Alden descifró las notas de Zalryr y Krolin recuperó 2 Pociones de Curación Mayor de una caja con trampa necrótica. Capturaron vivos a dos cultistas en los dormitorios, se infiltraron disfrazados con túnicas grises hasta la cámara del ritual y derrotaron a dos cultistas y dos sombras (que drenaron Fuerza a Krolin y Garrett) hasta forzar la rendición de Zalryr. Una aparición espectral de Vecna marcó al grupo con dones sobrenaturales (Charm of the Creeping Hand y Charm of the Eldritch Eye). Tras interrogar a Zalryr (confirmando el asesinato de Delvin y la existencia de otras células aisladas), lo entregaron vivo con sus notas al Capitán Merrick Thorne en el Enclave del Protector (+1 Fama con Alianza de los Lores, total 5), informaron a Kevori Fearnehart en el Salón de la Justicia y cobraron 580 po de Lord Neverember (bolsa común: 3.444 po).",
+    lineRanges: [[6407, 6885]]
   }
 ];
 
@@ -1663,10 +1699,14 @@ const LOCATIONS = [
   { name: "Posada El Descanso del Norte", region: "Camino Alto (a 1 jornada al sur de Neverwinter)", note: "Posta de viajeros donde la compañía cenó y descansó la noche del 21 de Ches, recogiendo rumores del puerto." },
   { name: "Neverwinter (Enclave del Protector, Salón de la Justicia y Distrito del Muelle)", region: "Costa de la Espada", note: "La Joya del Norte. Sede del Capitán Merrick Thorne (Alianza de los Lores), del Almacén de la Casa Vandar, la Esclusa Vieja y la posada El León Dorado." },
   { name: "Taberna de la Madera a la Deriva (Driftwood Tavern)", region: "Neverwinter", note: "Concurrida taberna construida con maderas de navíos varados, punto de encuentro de aventureros y rumores. La compañía cenó y descansó allí la noche del 22 al 23 de Ches (2 po cena + 4 po alojamiento)." },
-  { name: "Catacumbas occidentales de Neverwinter", region: "Ruinas occidentales de Neverwinter", note: "Subterráneos ocultos tras tablas mohosas en un callejón al oeste. Albergan una cámara inundada, las tumbas de Chanelle Hallwinter y la maga élfica Makalia, la rotonda cineraria y la Cripta de los Cantores Silenciados (altar de Oghma purificado) ante una puerta doble verdosa." }
+  { name: "Catacumbas occidentales de Neverwinter", region: "Ruinas occidentales de Neverwinter", note: "Subterráneos ocultos tras tablas mohosas en un callejón al oeste. Albergan las tumbas de Chanelle Hallwinter y Makalia, la Cripta de los Cantores Silenciados (Oghma) y, tras la puerta verdosa, el santuario inferior de Vecna (biblioteca, dormitorios y cámara del ritual), ya despejado y asegurado por la guardia." }
 ];
 
 const LOOT_AND_CLUES = [
+  { name: "Dones sobrenaturales de Vecna (Marcas de vigilancia)", type: "Dones sobrenaturales", note: "Otorgados por la aparición espectral de Vecna el 23 de Ches: Krolin y Garrett recibieron Charm of the Creeping Hand (5 usos: +1d10 necrótico y 5 PG temporales); Valeria y Alden recibieron Charm of the Eldritch Eye (3 usos de Clairvoyance sin espacio ni componentes). Mientras los conserven, sienten estar siendo observados.", lineRanges: [[6765, 6785]] },
+  { name: "Recompensa oficial de Lord Dagult Neverember (580 po)", type: "Recompensa · Tesoro", note: "Abonada el 23 de Ches en el Salón de la Justicia (400 po base + 100 po por Zalryr vivo + 80 po por 2 cultistas vivos; 145 po por integrante). Bolsa común actualizada a 3.444 po.", lineRanges: [[6880, 6885]] },
+  { name: "2 Pociones de Curación Mayor", type: "Consumible mágico", note: "Extraídas por Krolin el 23 de Ches de la cajita de ébano con trampa necrótica en la biblioteca de Zalryr.", lineRanges: [[6505, 6535]] },
+  { name: "Botín de los cultistas y pista de otras células bajo Neverwinter", type: "Equipo, tesoro y pista", note: "4 túnicas grises con capucha (equipadas durante la infiltración), 3 anillos con gema (10 po c/u), 4 globos oculares resecos, la llave oscura de Zalryr y sus notas. Zalryr confesó que existen otras células aisladas bajo Neverwinter que reciben instrucciones selladas desde fuera de la ciudad.", lineRanges: [[6600, 6630], [6820, 6845]] },
   { name: "Escudo +1 de Chanelle Hallwinter", type: "Objeto mágico (+1 CA adicional, sin sintonía)", note: "Purificado por el espíritu de Chanelle Hallwinter el 23 de Ches tras restaurarle su nombre y entregarle el guardapelo de Makalia. Equipado por Valeria (CA 18).", lineRanges: [[5959, 5980]] },
   { name: "Pergamino de Protección contra el bien y el mal, 5 varitas de incienso y bolsa de componentes", type: "Pergamino mágico y suministros", note: "Hallados en los estantes de la tumba de Makalia el 23 de Ches (el pergamino en un compartimento oculto de un tomo; las 5 varitas de 10 po c/u y la bolsa para Alden).", lineRanges: [[5945, 5957]] },
   { name: "Diamante de 300 po (componente de Revivir)", type: "Gema / Componente material", note: "Adquirido la mañana del 23 de Ches al Maestro lapidario en el Enclave del Protector; custodiado por Valeria para casos de emergencia.", lineRanges: [[5786, 5795]] },
@@ -4261,8 +4301,8 @@ const FACTIONS_RENOWN = [
     name: "Alianza de los Lores",
     kind: "Facción",
     region: "Costa de la Espada y el Norte",
-    renownParty: 4,
-    renownKrolin: 4,
+    renownParty: 5,
+    renownKrolin: 5,
     rank: "Aliados de confianza (3+)",
     attitude: "Aliada",
     summary: "Coalición de ciudades-estado y señores del Norte que vela por la estabilidad de la Costa de la Espada. Reconocimiento inicial obtenido vía Sildar Hallwinter y consolidado ante el Capitán Merrick Thorne en Neverwinter.",
@@ -4273,7 +4313,8 @@ const FACTIONS_RENOWN = [
     ],
     history: [
       { date: "8–20 de Ches, 1492 DR", delta: "+2", note: "Captura de Iarno Albrek, estabilización de Phandalin y recomendación de Sildar Hallwinter." },
-      { date: "22 de Ches, 1492 DR", delta: "+2", note: "Encargo del Distrito del Muelle de Neverwinter para el Capitán Merrick Thorne: captura de Bren, rendición incruenta de Vesper, carga intacta y libros de ruta sobre Malrik Vane." }
+      { date: "22 de Ches, 1492 DR", delta: "+2", note: "Encargo del Distrito del Muelle de Neverwinter para el Capitán Merrick Thorne: captura de Bren, rendición incruenta de Vesper, carga intacta y libros de ruta sobre Malrik Vane." },
+      { date: "23 de Ches, 1492 DR", delta: "+1", note: "Desmantelamiento de la célula de Vecna bajo Neverwinter y entrega con vida de Zalryr y sus notas al Capitán Merrick Thorne." }
     ]
   }
 ];
