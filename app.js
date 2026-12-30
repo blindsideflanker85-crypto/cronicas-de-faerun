@@ -615,6 +615,8 @@
         <button class="chip ${catalogCollection === 'all' ? 'active' : ''}" data-cat-col="all">Todo el catálogo</button>
         <button class="chip ${catalogCollection === 'Campañas y Aventuras' ? 'active' : ''}" data-cat-col="Campañas y Aventuras">Campañas y Aventuras</button>
         <button class="chip ${catalogCollection === 'Adventures in Faerûn' ? 'active' : ''}" data-cat-col="Adventures in Faerûn">Adventures in Faerûn</button>
+        <button class="chip ${catalogCollection === 'D&D Beyond Drops' ? 'active' : ''}" data-cat-col="D&D Beyond Drops">D&D Beyond Drops</button>
+        <button class="chip ${catalogCollection === 'Encuentros Gratuitos' ? 'active' : ''}" data-cat-col="Encuentros Gratuitos">Encuentros Gratuitos</button>
       </div>
       <div class="filters" style="margin-bottom:8px;">
         <button class="chip ${catalogStatus === 'all' ? 'active' : ''}" data-cat-st="all">Todos los estados</button>
