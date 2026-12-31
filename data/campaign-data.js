@@ -4,12 +4,12 @@ window.CAMPAIGN_DATA = window.CAMPAIGN_DATA || {};
 const CAMPAIGN_META = {
   title: "Crónicas de Faerûn",
   subtitle: "Códice de Campaña · Registro del Jugador",
-  currentDateHarptos: "23 de Ches, 1492 DR (tarde)",
-  currentLocation: "Neverwinter · Enclave del Protector / Salón de la Justicia",
-  lastSessionDate: "28 de diciembre de 2026",
+  currentDateHarptos: "24 de Ches, 1492 DR (mañana)",
+  currentLocation: "Neverwinter · Puerta Sur (rumbo al Camino Alto)",
+  lastSessionDate: "30 de diciembre de 2026",
   partyLevelSummary: "Krolin, Garrett, Valeria y Alden (Nivel 5)",
   companyName: "Compañía de Faerûn",
-  immediateSituation: "Tras abrir la puerta verdosa con el globo ocular de Delvin, la Compañía de Faerûn desmanteló la célula de Vecna oculta bajo Neverwinter: derrotó a tres cienos no-muertos, recuperó dos Pociones de Curación Mayor y las notas de Zalryr en la biblioteca, capturó vivos a dos cultistas en los dormitorios y, disfrazados con túnicas grises, irrumpieron en la cámara del ritual donde abatieron a dos cultistas y dos sombras y forzaron la rendición de Zalryr. Una aparición espectral de Vecna marcó al grupo con dones sobrenaturales (Charm of the Creeping Hand para Krolin y Garrett; Charm of the Eldritch Eye para Valeria y Alden). Tras interrogar a Zalryr, entregaron al líder y sus notas al Capitán Merrick Thorne (+1 Fama con la Alianza de los Lores, total 5), informaron a Kevori Fearnehart en el Salón de la Justicia y cobraron 580 po de Lord Neverember (bolsa común: 3.444 po). Queda la tarde libre en Neverwinter para descansar (recuperar el drenaje de Fuerza de Krolin y Garrett) y decidir el siguiente paso."
+  immediateSituation: "Tras descansar la noche del 23 al 24 de Ches en La Taberna de la Madera a la Deriva (-6 po; drenaje de Fuerza de Krolin y Garrett recuperado), la Compañía de Faerûn visitó la enfermería de la Orden de la Luz Serena, donde la Hermana Elara reveló que un leñador vio a unos bandidos llevarse vivo a Tomas hacia las rutas que bordean los bosques de Phandalin tras asaltar el carro en el cruce del Camino Alto con el Sendero de Triboar. Después acudieron a la Casa del Conocimiento: Alden confirmó (Conoc. arcano 22) que los dones de Vecna son finitos y su sensación de vigilancia desaparece al agotar sus usos, mientras el Maestro Archivista Theron explicó que Alzar a los muertos solo alcanza 10 días y una Resurrección exigiría un sumo sacerdote fuera de Neverwinter. Antes de salir por la Puerta Sur, Alden compró 20 raciones (10 po; bolsa común: 3.428 po) y el grupo se dispone a marchar hacia el sur por el Camino Alto."
 };
 
 const CHARACTERS = [
@@ -22,7 +22,7 @@ const CHARACTERS = [
     category: "active_party",
     status: "Activo · Líder de la Compañía",
     firstSeen: "21 nov 2026 · Fuerte de las Tierras Fronterizas",
-    lastSeen: "23 de Ches (tarde) · Enclave del Protector (Neverwinter)",
+    lastSeen: "24 de Ches (mañana) · Puerta Sur de Neverwinter",
     arc: "Toda la campaña",
     summary: "Protagonista y explorador curtido (humano, 41 años, trasfondo Guía). Subió a Nivel 5 el 19 de Ches tras abatir a Nezznar la Araña Negra y rescatar a Nundro Rockseeker en la Cueva del Oleaje. Titular de la escritura de la Mansión Tresendar como Bastión de la Compañía.",
     facts: [
@@ -32,7 +32,8 @@ const CHARACTERS = [
       "Consiguió con respeto e ingenio que la banshee Agatha aceptara tres frascos de perfume fino y revelara el nombre del hechicero netherino Dresina.",
       "Firmó el 20 de Ches la escritura de posesión de la Mansión Tresendar (250 po a Elmar Barthen para su reforma en ~25 días) con residencia para toda la compañía.",
       "La noche del 22 de Ches patrulló Neverwinter junto a Garrett y Valeria, recogió el globo ocular reseco de Delvin Fearnehart (detectando magia de Adivinación) y dio su palabra a Kevori de investigar el asesinato.",
-      "El 23 de Ches lideró el asalto a la célula de Vecna bajo Neverwinter, abrió la cajita de ébano de la biblioteca (2 Pociones de Curación Mayor), recibió el don sobrenatural Charm of the Creeping Hand (5 usos) de la aparición de Vecna y entregó vivo a Zalryr al Capitán Merrick Thorne."
+      "El 23 de Ches lideró el asalto a la célula de Vecna bajo Neverwinter, abrió la cajita de ébano de la biblioteca (2 Pociones de Curación Mayor), recibió el don sobrenatural Charm of the Creeping Hand (5 usos) de la aparición de Vecna y entregó vivo a Zalryr al Capitán Merrick Thorne.",
+      "Esa misma noche en La Taberna de la Madera a la Deriva confesó al grupo la carga que siente por la muerte de Kira, acompañó a Valeria en silencio durante su vigilia y, el 24 de Ches tras visitar la Orden de la Luz Serena y la Casa del Conocimiento, decidió encabezar la marcha hacia el sur tras la pista de Tomas."
     ],
     quotes: [
       "«Primero de todo os agradezco la confianza como líder del grupo pero por favor todos aquí estamos al mismo nivel. Vuestras opiniones y decisiones pesan tanto como las mías.»",
@@ -50,7 +51,7 @@ const CHARACTERS = [
     category: "active_party",
     status: "Activo · Compañero",
     firstSeen: "29 nov 2026 · Posada del Viajero",
-    lastSeen: "23 de Ches (tarde) · Enclave del Protector (Neverwinter)",
+    lastSeen: "24 de Ches (mañana) · Puerta Sur de Neverwinter",
     arc: "Camino a Phandalin, Phandalin, Thundertree, Cragmaw, Tierras del Este y Cueva del Oleaje",
     summary: "Guerrero humano veterano de barba entrecana, cota de mallas, Talon, mandoble y Capa de Protección (+1 CA y salvaciones). Subió a Nivel 5 el 19 de Ches tras la Cueva del Oleaje.",
     facts: [
@@ -58,7 +59,8 @@ const CHARACTERS = [
       "En la Cueva del Oleaje se sintonizó con la Capa de Protección hallada junto a Tharden Rockseeker y remató a la serpiente constrictora gigante del estanque oscuro.",
       "Bloqueó las presas de agua en Cragmaw Hideout, detectó al nothic bajo Tresendar, sostuvo el umbral frente a los osgos de Nosk y aguantó en vanguardia frente a Nezznar y sus osgos.",
       "Krolin lo bautizó jocosamente como «nuestro padre de batallas» y «Abuelo».",
-      "El 23 de Ches disipó con Talon una de las sombras de Zalryr (sufriendo drenaje de Fuerza), recibió el don Charm of the Creeping Hand (5 usos) y frenó junto a Valeria y Alden la tentación de ejecutar a Zalryr rendido."
+      "El 23 de Ches disipó con Talon una de las sombras de Zalryr (sufriendo drenaje de Fuerza), recibió el don Charm of the Creeping Hand (5 usos) y frenó junto a Valeria y Alden la tentación de ejecutar a Zalryr rendido.",
+      "Esa noche respaldó con firmeza a Valeria en la taberna al defender la búsqueda de Tomas y, tras el descanso largo del 24 de Ches, recuperó por completo su Fuerza (19)."
     ],
     quotes: [
       "«Gundren confió en nosotros y lleva nuestros honorarios, no podemos dejarlo tirado.»",
@@ -77,14 +79,15 @@ const CHARACTERS = [
     category: "active_party",
     status: "Activa · Compañera",
     firstSeen: "1 dic 2026 · Posada del Stonehill (Phandalin)",
-    lastSeen: "23 de Ches (tarde) · Enclave del Protector (Neverwinter)",
+    lastSeen: "24 de Ches (mañana) · Puerta Sur de Neverwinter",
     arc: "Phandalin, Cragmaw, Thundertree, Tierras del Este y Cueva del Oleaje",
     summary: "Clériga itinerante llegada desde Neverwinter en busca del convoy médico y el acólito Tomas. Sintonizada con el Anillo de Protección de Hamun Kost y equipada con el Escudo +1 de Chanelle Hallwinter (CA 18). Alcanzó el Nivel 5 el 19 de Ches tras la Cueva del Oleaje.",
     facts: [
       "Sirve a la Orden de la Luz Serena; busca al acólito Tomas, de quien Sildar confirmó el 18 de Ches que no estaba entre los caídos del asalto en Triboar.",
       "Subió a Nivel 3 el 9 de Ches, a Nivel 4 el 13 de Ches (War Caster) y alcanzó el Nivel 5 el 19 de Ches tras derrotar a Nezznar y sanar a Nundro Rockseeker.",
       "La mañana del 20 de Ches consagró y purificó los sótanos y la cripta de la Mansión Tresendar antes de partir hacia Neverwinter.",
-      "El 23 de Ches identificó el símbolo de Vecna, forzó la rendición de dos cultistas, remató a Zalryr hasta hacerlo rendirse con Llama Sagrada y recibió el don Charm of the Eldritch Eye (3 usos de Clairvoyance)."
+      "El 23 de Ches identificó el símbolo de Vecna, forzó la rendición de dos cultistas, remató a Zalryr hasta hacerlo rendirse con Llama Sagrada y recibió el don Charm of the Eldritch Eye (3 usos de Clairvoyance).",
+      "La noche del 23 de Ches defendió con firmeza la búsqueda de Tomas, compartió con Krolin el peso de su culpa por no haber protegido el convoy médico y, el 24 de Ches, recibió de la Hermana Elara la confirmación de que Tomas fue visto con vida rumbo a los bosques de Phandalin."
     ],
     quotes: [
       "«Hace casi dos décimos, un pequeño convoy con medicinas para las granjas del sur —y un joven acólito llamado Tomas que viajaba con ellos— desapareció sin dejar rastro entre el Camino Alto y el Sendero de Triboar.»",
@@ -102,7 +105,7 @@ const CHARACTERS = [
     category: "active_party",
     status: "Activo · Compañero",
     firstSeen: "2 dic 2026 · Huerto de Daran Edermath (Phandalin)",
-    lastSeen: "23 de Ches (tarde) · Enclave del Protector (Neverwinter)",
+    lastSeen: "24 de Ches (mañana) · Puerta Sur de Neverwinter",
     arc: "Phandalin, Cragmaw, Thundertree, Tierras del Este y Cueva del Oleaje",
     summary: "Joven mago erudito avalado por la hermana Garaele y Daran Edermath, sintonizado con el Bastón de Defensa y portador de la Varita de Proyectiles Mágicos. Alcanzó el Nivel 5 el 19 de Ches.",
     facts: [
@@ -110,7 +113,8 @@ const CHARACTERS = [
       "En la Cueva del Oleaje recuperó con Mano de Mago la Varita de Proyectiles Mágicos del fondo del estanque oscuro, castigó a Nezznar con sus proyectiles y remató al último osgo.",
       "Identificó el carácter psiónico-aberrante de los goblins grises con cristal incrustado en el cráneo.",
       "La noche del 22 de Ches en la Taberna de la Madera a la Deriva examinó el globo ocular reseco (Conocimiento Arcano 28) e identificó la reliquia como una brújula ritual de Adivinación vinculada a Vecna («El Inmortal»).",
-      "El 23 de Ches descifró los pergaminos de Zalryr en la biblioteca (Investigación 26), recibió el don Charm of the Eldritch Eye (3 usos de Clairvoyance) e interrogó a Zalryr (Persuasión 19) sobre las otras células bajo Neverwinter."
+      "El 23 de Ches descifró los pergaminos de Zalryr en la biblioteca (Investigación 26), recibió el don Charm of the Eldritch Eye (3 usos de Clairvoyance) e interrogó a Zalryr (Persuasión 19) sobre las otras células bajo Neverwinter.",
+      "El 24 de Ches investigó en la Casa del Conocimiento (Conoc. arcano 22) confirmando que los dones de Vecna se extinguen al gastar sus cargas, y compró 20 raciones de viaje (10 po) en la Puerta Sur antes de partir (tiene pendiente volver a invocar a su familiar Céfiro al acampar)."
     ],
     quotes: [
       "«Soy mago, señor. No tengo la fuerza de vuestro guerrero ni la fe de la clériga, pero puedo protegerme con magia, abrir brecha a distancia con proyectiles y fuego arcano... Si me aceptáis para ir a rescatar a Gundren y a su escolta, no pido oro.»"
@@ -1153,6 +1157,48 @@ const CHARACTERS = [
     lineRanges: [[6655, 6865]],
     related: ["krolin", "alden", "garrett", "valeria", "merrick_thorne", "delvin_fearnehart"],
     tags: ["Enemigo", "Capturado", "Vecna", "Neverwinter"]
+  },
+  {
+    id: "hermana_elara",
+    name: "Hermana Elara",
+    role: "Sanadora de la Orden de la Luz Serena · Neverwinter",
+    category: "allies",
+    status: "Activa · En la capilla-enfermería de Neverwinter",
+    firstSeen: "28 dic 2026 (24 de Ches) · Enfermería de la Orden de la Luz Serena",
+    lastSeen: "24 de Ches (mañana) · Neverwinter",
+    arc: "Neverwinter · Búsqueda de Tomas",
+    summary: "Hermana de la Orden de la Luz Serena que recibió a Valeria y al grupo la mañana del 24 de Ches en la capilla-enfermería junto al linde del Enclave del Protector.",
+    facts: [
+      "Informó de que un carretero halló los restos saqueados del convoy médico junto a un barranco en el cruce del Camino Alto con el Sendero de Triboar, sin cuerpos con el hábito de la Orden.",
+      "Transmitió el testimonio de un leñador que vio a unos bandidos llevarse vivo al joven sanador hacia el sur, rumbo a las rutas que bordean los bosques de Phandalin."
+    ],
+    quotes: [
+      "«Un leñador que merodeaba por allí aseguró haber visto a unos bandidos llevándose vivo a un muchacho vestido de sanador hacia el sur, rumbo a las rutas que bordean los bosques de Phandalin.»"
+    ],
+    lineRanges: [[6969, 6975]],
+    related: ["valeria", "tomas", "krolin"],
+    tags: ["Neverwinter", "Orden de la Luz Serena", "Tomas"]
+  },
+  {
+    id: "archivista_theron",
+    name: "Maestro Archivista Theron",
+    role: "Erudito de Oghma · Casa del Conocimiento (Neverwinter)",
+    category: "allies",
+    status: "Activo · En la Casa del Conocimiento",
+    firstSeen: "28 dic 2026 (24 de Ches) · Casa del Conocimiento",
+    lastSeen: "24 de Ches (mañana) · Casa del Conocimiento (Neverwinter)",
+    arc: "Neverwinter · Casa del Conocimiento",
+    summary: "Archivista mayor del templo de Oghma en el Enclave del Protector. Facilitó tratados arcanos a Alden y aconsejó con compasión a Krolin sobre la magia de resurrección.",
+    facts: [
+      "Explicó que Alzar a los muertos solo alcanza los diez días tras la muerte (500 po en diamante, disponible en Neverwinter).",
+      "Advirtió que tras semanas, meses o años hace falta una Resurrección (1.000 po en diamante y un sumo sacerdote de rango superior ausente en Neverwinter desde la catástrofe del Monte Hotenow, solo hallable en Aguas Profundas o en un archisacerdote itinerante)."
+    ],
+    quotes: [
+      "«Y aun así, recordad siempre que ninguna magia obliga a volver a un alma que ya halló descanso.»"
+    ],
+    lineRanges: [[6980, 6996]],
+    related: ["krolin", "alden", "valeria"],
+    tags: ["Neverwinter", "Oghma", "Casa del Conocimiento"]
   }
 ];
 
@@ -1200,10 +1246,10 @@ const QUESTS = [
     status: "active",
     giver: "Valeria (Orden de la Luz Serena)",
     reward: "Honor y deber de compañerismo",
-    summary: "Un convoy con medicinas y el joven acólito Tomas desaparecieron entre el Camino Alto y el Sendero de Triboar. El 14 y 18 de Ches, Sildar confirmó por los legajos de Iarno y un carretero que el convoy fue asaltado cerca del cruce, pero ningún acólito con túnica de la Orden estaba entre los caídos: Tomas sobrevivió y fue retenido.",
-    nextStep: "Seguir su pista en cuanto hayáis rescatado a los hermanos de Gundren en la Cueva del Oleaje.",
-    lineRanges: [[1157, 1157], [1952, 1952], [2134, 2179], [4203, 4206], [4793, 4794]],
-    related: ["tomas", "valeria", "linene", "sildar"]
+    summary: "Un convoy con medicinas y el joven acólito Tomas desaparecieron entre el Camino Alto y el Sendero de Triboar. El 14 y 18 de Ches, Sildar confirmó por los legajos de Iarno y un carretero que el convoy fue asaltado cerca del cruce, sin ningún acólito entre los caídos. El 24 de Ches, la Hermana Elara confirmó en Neverwinter que un leñador vio a unos bandidos llevarse vivo a Tomas hacia el sur, rumbo a las rutas que bordean los bosques de Phandalin.",
+    nextStep: "Marchar hacia el sur desde Neverwinter por el Camino Alto rumbo al cruce del Sendero de Triboar para seguir el rastro del convoy y los bandidos.",
+    lineRanges: [[1157, 1157], [1952, 1952], [2134, 2179], [4203, 4206], [4793, 4794], [6969, 7030]],
+    related: ["tomas", "valeria", "linene", "sildar", "hermana_elara"]
   },
   {
     id: "q_leones_azules",
@@ -1674,6 +1720,22 @@ const TIMELINE = [
     title: "Célula de Vecna desmantelada y recompensa en Neverwinter",
     text: "Tras descansar junto al altar de Oghma y abatir a tres cienos no-muertos en la cámara inundada, encajaron el ojo de Delvin en la calavera para descender al santuario de Vecna. En la biblioteca Alden descifró las notas de Zalryr y Krolin recuperó 2 Pociones de Curación Mayor de una caja con trampa necrótica. Capturaron vivos a dos cultistas en los dormitorios, se infiltraron disfrazados con túnicas grises hasta la cámara del ritual y derrotaron a dos cultistas y dos sombras (que drenaron Fuerza a Krolin y Garrett) hasta forzar la rendición de Zalryr. Una aparición espectral de Vecna marcó al grupo con dones sobrenaturales (Charm of the Creeping Hand y Charm of the Eldritch Eye). Tras interrogar a Zalryr (confirmando el asesinato de Delvin y la existencia de otras células aisladas), lo entregaron vivo con sus notas al Capitán Merrick Thorne en el Enclave del Protector (+1 Fama con Alianza de los Lores, total 5), informaron a Kevori Fearnehart en el Salón de la Justicia y cobraron 580 po de Lord Neverember (bolsa común: 3.444 po).",
     lineRanges: [[6407, 6885]]
+  },
+  {
+    id: "tl_23_ches_noche_taberna",
+    day: "28 dic 2026",
+    harptos: "23 de Ches, 1492 DR (tarde y noche)",
+    title: "Descanso en La Taberna de la Madera a la Deriva y confesiones",
+    text: "De regreso a La Taberna de la Madera a la Deriva para reponer fuerzas, el grupo debate el siguiente paso mientras avanzan las obras de Tresendar. Tras una breve tensión en la mesa, Krolin acepta buscar a Tomas junto a Valeria, pregunta sobre la magia capaz de devolver a los muertos y confiesa la carga que arrastra por la caída de Kira. Alden advierte que Céfiro murió en las catacumbas y pospone el ritual de invocación. Más tarde, Krolin acude al cuarto de Valeria para hablar de sus heridas y velar juntos en silencio hasta el alba.",
+    lineRanges: [[6886, 6965]]
+  },
+  {
+    id: "tl_24_ches_manana",
+    day: "28–30 dic 2026",
+    harptos: "24 de Ches, 1492 DR (mañana)",
+    title: "Orden de la Luz Serena, Casa del Conocimiento y marcha al sur",
+    text: "Completado el descanso largo (Fuerza restaurada y -6 po en la posada), visitan a la Hermana Elara en la Orden de la Luz Serena, quien revela que unos bandidos se llevaron vivo a Tomas hacia las rutas que bordean los bosques de Phandalin tras asaltar el carro en el cruce de Triboar. En la Casa del Conocimiento, Alden (Conoc. arcano 22) confirma que los dones de Vecna desaparecen al gastar sus usos y el Maestro Archivista Theron detalla los límites de Alzar a los muertos y Resurrección. Con 20 raciones compradas por Alden en la Puerta Sur (10 po; bolsa común: 3.428 po), la Compañía de Faerûn parte hacia el sur por el Camino Alto.",
+    lineRanges: [[6966, 7030]]
   }
 ];
 
@@ -1699,11 +1761,14 @@ const LOCATIONS = [
   { name: "Posada El Descanso del Norte", region: "Camino Alto (a 1 jornada al sur de Neverwinter)", note: "Posta de viajeros donde la compañía cenó y descansó la noche del 21 de Ches, recogiendo rumores del puerto." },
   { name: "Neverwinter (Enclave del Protector, Salón de la Justicia y Distrito del Muelle)", region: "Costa de la Espada", note: "La Joya del Norte. Sede del Capitán Merrick Thorne (Alianza de los Lores), del Almacén de la Casa Vandar, la Esclusa Vieja y la posada El León Dorado." },
   { name: "Taberna de la Madera a la Deriva (Driftwood Tavern)", region: "Neverwinter", note: "Concurrida taberna construida con maderas de navíos varados, punto de encuentro de aventureros y rumores. La compañía cenó y descansó allí la noche del 22 al 23 de Ches (2 po cena + 4 po alojamiento)." },
-  { name: "Catacumbas occidentales de Neverwinter", region: "Ruinas occidentales de Neverwinter", note: "Subterráneos ocultos tras tablas mohosas en un callejón al oeste. Albergan las tumbas de Chanelle Hallwinter y Makalia, la Cripta de los Cantores Silenciados (Oghma) y, tras la puerta verdosa, el santuario inferior de Vecna (biblioteca, dormitorios y cámara del ritual), ya despejado y asegurado por la guardia." }
+  { name: "Catacumbas occidentales de Neverwinter", region: "Ruinas occidentales de Neverwinter", note: "Subterráneos ocultos tras tablas mohosas en un callejón al oeste. Albergan las tumbas de Chanelle Hallwinter y Makalia, la Cripta de los Cantores Silenciados (Oghma) y, tras la puerta verdosa, el santuario inferior de Vecna (biblioteca, dormitorios y cámara del ritual), ya despejado y asegurado por la guardia." },
+  { name: "Capilla-Enfermería de la Orden de la Luz Serena", region: "Neverwinter (linde del Enclave del Protector)", note: "Pequeña capilla y enfermería de la orden de Valeria donde la Hermana Elara compartió el 24 de Ches las noticias del leñador sobre el paradero de Tomas." },
+  { name: "Casa del Conocimiento (Templo de Oghma)", region: "Neverwinter · Enclave del Protector", note: "Gran biblioteca y templo de mármol de Oghma. El 24 de Ches Alden confirmó allí la naturaleza finita de las marcas de Vecna y el Maestro Archivista Theron asesoró a Krolin sobre magia de resurrección." }
 ];
 
 const LOOT_AND_CLUES = [
-  { name: "Dones sobrenaturales de Vecna (Marcas de vigilancia)", type: "Dones sobrenaturales", note: "Otorgados por la aparición espectral de Vecna el 23 de Ches: Krolin y Garrett recibieron Charm of the Creeping Hand (5 usos: +1d10 necrótico y 5 PG temporales); Valeria y Alden recibieron Charm of the Eldritch Eye (3 usos de Clairvoyance sin espacio ni componentes). Mientras los conserven, sienten estar siendo observados.", lineRanges: [[6765, 6785]] },
+  { name: "Bolsa común y 20 raciones de viaje (3.428 po)", type: "Provisiones y tesoro", note: "Tras abonar 6 po por la estancia en La Taberna de la Madera a la Deriva y 10 po por 20 raciones secas en la Puerta Sur de Neverwinter (5 para cada integrante), la bolsa común de la Compañía de Faerûn queda en 3.428 po (24 de Ches).", lineRanges: [[6969, 7030]] },
+  { name: "Dones sobrenaturales de Vecna (Marcas de vigilancia)", type: "Dones sobrenaturales", note: "Otorgados por la aparición espectral de Vecna el 23 de Ches: Krolin y Garrett recibieron Charm of the Creeping Hand (5 usos: +1d10 necrótico y 5 PG temporales); Valeria y Alden recibieron Charm of the Eldritch Eye (3 usos de Clairvoyance sin espacio ni componentes). El 24 de Ches Alden confirmó en la Casa del Conocimiento (Conoc. arcano 22) que son reservas finitas y no implican posesión ni control: al agotar su última carga, el vínculo y la sensación de vigilancia se disipan.", lineRanges: [[6765, 6785], [6886, 6891], [6980, 6996]] },
   { name: "Recompensa oficial de Lord Dagult Neverember (580 po)", type: "Recompensa · Tesoro", note: "Abonada el 23 de Ches en el Salón de la Justicia (400 po base + 100 po por Zalryr vivo + 80 po por 2 cultistas vivos; 145 po por integrante). Bolsa común actualizada a 3.444 po.", lineRanges: [[6880, 6885]] },
   { name: "2 Pociones de Curación Mayor", type: "Consumible mágico", note: "Extraídas por Krolin el 23 de Ches de la cajita de ébano con trampa necrótica en la biblioteca de Zalryr.", lineRanges: [[6505, 6535]] },
   { name: "Botín de los cultistas y pista de otras células bajo Neverwinter", type: "Equipo, tesoro y pista", note: "4 túnicas grises con capucha (equipadas durante la infiltración), 3 anillos con gema (10 po c/u), 4 globos oculares resecos, la llave oscura de Zalryr y sus notas. Zalryr confesó que existen otras células aisladas bajo Neverwinter que reciben instrucciones selladas desde fuera de la ciudad.", lineRanges: [[6600, 6630], [6820, 6845]] },
